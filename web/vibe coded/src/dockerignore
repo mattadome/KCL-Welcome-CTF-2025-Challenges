@@ -1,0 +1,4 @@
+# Nothing heavy here, but good hygiene
+*.log
+.DS_Store
+.git

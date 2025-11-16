@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Mock Social — Barebones</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header class="site-header">
+            <h1>Mock Social</h1>
+            <p class="subtitle">A super simple, single-page mockup</p>
+        </header>
+
+        <main class="feed" id="feed">
+            <!-- Post 1 -->
+            <article class="post" id="post-101" data-id="101">
+                <div class="post__header">
+                    <div class="avatar" aria-hidden="true">A</div>
+                    <div>
+                        <h2 class="post__title">A quiet morning</h2>
+                        <p class="post__meta">by @alice • 2 min ago</p>
+                    </div>
+                </div>
+                <p class="post__body">
+                    Coffee ☕ + sunrise 🌅 = perfect start. What’s your ritual?
+                </p>
+                <div class="post__actions">
+                    <a
+                        class="like-btn"
+                        href="https://api.totallyarealapi.com/api/v1/post?id=101"
+                        data-id="101"
+                        role="button"
+                        aria-label="Like this post"
+                    >
+                        ❤️ Like
+                    </a>
+                    <span class="like-count" aria-live="polite" data-for="101"
+                        >0</span
+                    >
+                </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article class="post" id="post-102" data-id="102">
+                <div class="post__header">
+                    <div class="avatar" aria-hidden="true">B</div>
+                    <div>
+                        <h2 class="post__title">Desk setup check</h2>
+                        <p class="post__meta">by @bob • 15 min ago</p>
+                    </div>
+                </div>
+                <p class="post__body">
+                    Finally cable-managed the beast. Rate my setup? 🔧🖥️
+                </p>
+                <div class="post__actions">
+                    <a
+                        class="like-btn"
+                        href="https://api.totallyarealapi.com/api/v1/post?id=102"
+                        data-id="102"
+                        role="button"
+                        aria-label="Like this post"
+                    >
+                        ❤️ Like
+                    </a>
+                    <span class="like-count" aria-live="polite" data-for="102"
+                        >0</span
+                    >
+                </div>
+            </article>
+
+            <!-- Post 3 -->
+            <article class="post" id="post-103" data-id="103">
+                <div class="post__header">
+                    <div class="avatar" aria-hidden="true">C</div>
+                    <div>
+                        <h2 class="post__title">Tiny win</h2>
+                        <p class="post__meta">by @cara • 1 hr ago</p>
+                    </div>
+                </div>
+                <p class="post__body">
+                    Shipped a tiny bugfix that saved a hundred clicks. 🎉
+                </p>
+                <div class="post__actions">
+                    <a
+                        class="like-btn"
+                        href="https://api.totallyarealapi.com/api/v1/post?id=103"
+                        data-id="103"
+                        role="button"
+                        aria-label="Like this post"
+                    >
+                        ❤️ Like
+                    </a>
+                    <span class="like-count" aria-live="polite" data-for="103"
+                        >0</span
+                    >
+                </div>
+            </article>
+        </main>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+        <script>
+            window.MOCK_SOCIAL_CONFIG = {
+                apiKey: "a2Nse2QwbnRfaDRyZGMwZDNfczNjcjN0cyF9",
+            };
+        </script>
+        <script src="app.js"></script>
+    </body>
+</html>
